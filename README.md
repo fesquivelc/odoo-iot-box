@@ -24,6 +24,18 @@ to the public internet.
 
 ## Windows service
 
+### From the release ZIP (no .NET needed)
+
+Download `pos-print-agent-win-x64.zip` from the latest release, extract it, then
+right click `register-windows-service.ps1` > **Run with PowerShell**. The
+script asks for administrator rights through UAC, copies the self-contained
+agent to `C:\Program Files\POS Print Agent`, registers `PosPrintAgent` as an
+automatic Windows Service (restarted on failure), starts it and opens
+`http://127.0.0.1:18181`. Running it again updates the program and keeps the
+token and printers. To remove the service, run `uninstall-windows.ps1`.
+
+### From source
+
 Run PowerShell as a normal user from this directory. The script requests
 administrator privileges through UAC, publishes the application, registers
 `PosPrintAgent` as an automatic Windows Service, and starts it:

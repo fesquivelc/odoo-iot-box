@@ -39,7 +39,7 @@ jobs:
       - shell: pwsh
         if: matrix.rid == 'win-x64'
         run: |
-          Copy-Item install-windows.ps1 publish/${{ matrix.rid }}/install-windows.ps1
+          Copy-Item register-windows-service.ps1 publish/${{ matrix.rid }}/register-windows-service.ps1
           Copy-Item uninstall-windows.ps1 publish/${{ matrix.rid }}/uninstall-windows.ps1
       - shell: pwsh
         run: |
